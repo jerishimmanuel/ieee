@@ -1,0 +1,257 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f8f9fa;
+    }
+    /* The ieee-header class is now fully responsible for its styling */
+    .ieee-header {
+      background: url('/assets/KECB.jpg') center/cover no-repeat; /* Set background here */
+      color: white;
+      padding: 30px 20px 20px; /* Adjusted padding as per original inline style */
+      text-align: center;
+    }
+    .ieee-header h1 {
+      font-size: 48px;
+      font-weight: bold;
+      font-family: sans-serif; /* Moved inline style to CSS */
+    }
+    .ieee-header h3 {
+      font-size: 28px;
+      font-weight: 300;
+      font-family: sans-serif; /* Moved inline style to CSS */
+    }
+    .nav-link.active {
+      background-color: #007b7b !important;
+      color: white !important;
+    }
+    .ieee-topbar {
+      background-color: #e9ecef;
+      font-size: 14px;
+      padding: 5px 15px;
+      text-align: center;
+    }
+    .ieee-topbar a {
+      color: #007b7b;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    .ieee-logo {
+      max-width: 160px;
+      /* Added object-fit for better scaling within its container */
+      object-fit: contain;
+    }
+    .event-card {
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+      transition: transform 0.2s;
+    }
+    .event-card:hover {
+      transform: scale(1.02);
+    }
+    .event-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .fab {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background-color: #007b7b;
+      color: white;
+      font-size: 24px;
+      border-radius: 50%;
+      padding: 15px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      cursor: pointer;
+      z-index: 999;
+    }
+    .filter-select {
+      max-width: 200px;
+    }
+    .section-title {
+      margin: 60px 0 20px;
+      text-align: center;
+    }
+    .team-card img {
+      border-radius: 50%;
+      height: 100px;
+      width: 100px;
+      object-fit: cover;
+    }
+    .btn-primary {
+      background-color: #007b7b;
+      border-color: #007b7b;
+    }
+    .btn-primary:hover {
+      background-color: #007b7b;
+      border-color: #007b7b;
+    }
+
+    /* Styling for uniform image sizing and color customization */
+    .gallery-img {
+      width: 100%;
+      height: 200%; /* Adjusted to match event-img height */
+      object-fit: cover; /* Ensures the image covers the area, cropping if necessary */
+      border-radius: 8px;
+    }
+
+    .event-card h5, .event-card p {
+      color: #000;
+    }
+
+    /* Optional: Add responsive styling */
+    @media (max-width: 767px) {
+      .container h2 {
+        font-size: 1.5rem;
+      }
+      .container h4 {
+        font-size: 1.2rem;
+      }
+      .container p {
+        font-size: 0.95rem;
+      }
+    }
+
+    /* Footer styles - consolidated */
+    footer {
+      background-color: #007b7b;
+      color: white;
+    }
+    .footer-icons a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border: 1px solid white;
+      color: white;
+      border-radius: 50%;
+      font-size: 18px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    .footer-icons a:hover {
+      background-color: white;
+      color: #007b7b;
+      text-decoration: none;
+    }
+    /* Moved inline styles to CSS for better maintainability */
+    .about-institution-border {
+      border-left: 2px solid #000;
+      padding-left: 20px;
+    }
+    .about-institution-heading {
+      color: #007b7b;
+    }
+    .membership-heading {
+      font-weight: 700;
+      text-shadow: 1px 1px 3px #999;
+      color: #007b7b;
+    }
+    .membership-subheading {
+      font-weight: 700;
+      color: #000;
+    }
+    .join-society-button {
+      background-color: #007b7b;
+      color: white;
+    }
+    .right-aligned-button-wrapper {
+      text-align: right;
+      margin-top: 20px;
+      margin-bottom: 60px;
+    }
+    .float-right-logo {
+      float: right;
+    }
+    .custom-border-end {
+      border-right: 2px solid #007b7b;
+    }
+
+    .about-institution-heading {
+      font-style: italic;
+      font-weight: 600;
+      color: #007b7b;
+    }
+
+    .carousel-inner img {
+      max-height: 350px;
+      /* Changed to cover to ensure the image fills the area, potentially cropping */
+      object-fit: cover;
+    }
+
+    .gallery-img {
+  width: 100%;
+  height: 380px;        /* fixed height */
+  object-fit: cover;   /* fills frame */
+}
